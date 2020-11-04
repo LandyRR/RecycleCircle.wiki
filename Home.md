@@ -14,13 +14,15 @@ Young Adults, aged 18 - 30 years, especially students and young professionals wh
 
 Location: 
 Most of the young adults living in the inner city area (Bajracharya,Pojani & Sipe, 2019).
+ ![location](https://github.com/LandyRR/RecycleCircle/blob/main/Related%20Research/location.png?raw=true).
 
 Busy Lifestyle
 Most young adults (81%) got engaged in work and/or study (Australian Bureau of Statistics, 2019).
- ![My Unicorn](https://github.com/unicorn.png).
+ ![Education](https://github.com/LandyRR/RecycleCircle/blob/main/Related%20Research/education.png?raw=true).
 
 Financial Condition
 Some young adults are not fully independent but they are trying to be more independent. (Australian Bureau of Statistics, 2019).
+ ![Financial](https://github.com/LandyRR/RecycleCircle/blob/main/Related%20Research/financial.png?raw=true).
 
 
 # Motivation & Aims
